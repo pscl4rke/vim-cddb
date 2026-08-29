@@ -12,8 +12,9 @@ syn match cddbDiscKey "^D[A-Z0-9]*="
 syn match cddbDiscId "^DISCID=.*$"
 
 syn match cddbError "  "
-" Prefer straight quotes...
+" Prefer straight quotes, ordinary dashes etc...
 syn match cddbError "´"
+syn match cddbError "‐"
 
 hi def link cddbComment Comment
 hi def link cddbCatchallKey Identifier
