@@ -14,6 +14,7 @@ syn match cddbDiscId "^DISCID=.*$"
 syn match cddbError "  "
 " Prefer straight quotes, ordinary dashes etc...
 syn match cddbError "´"
+syn match cddbError "’"
 syn match cddbError "‐"
 
 hi def link cddbComment Comment
